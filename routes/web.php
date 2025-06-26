@@ -12,6 +12,7 @@ use App\Http\Controllers\DashboardController;
 use App\Http\Controllers\AdminOrderController;
 use App\Http\Controllers\BannerController;
 use App\Http\Controllers\MyCommerceController;
+use App\Http\Controllers\SearchController;
 use App\Http\Controllers\ContactFormController;
 use App\Http\Controllers\SubCategoryController;
 use App\Http\Controllers\BlogCategoryController;
@@ -34,6 +35,10 @@ Route::post('/contact/store', [ContactFormController::class, 'store'])->name('co
 Route::get('/blog', [MyCommerceController::class, 'blog'])->name('blog');
 Route::get('/blog-detail/{id}', [MyCommerceController::class, 'blogDetail'])->name('blog-detail');
 Route::get('/category-wise-blogs/{id}', [MyCommerceController::class, 'categoryWiseBlogs'])->name('category-wise-blogs');
+
+
+Route::get('/search', [SearchController::class, 'search'])->name('search.form');
+Route::post('/search', [SearchController::class, 'handleSearch'])->name('search.handle');
 
 
 Route::post('/add-to-cart/{id}', [CartController::class, 'index'])->name('add-to-cart');

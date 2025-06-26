@@ -94,6 +94,14 @@
                             </div>
                         </div>
 
+                        <div class="form-group row">
+                            <label for="" class="col-sm-3 control-label">Product Material</label>
+                            <div class="col-sm-9">
+                                <input type="text" class="form-control" id="" name="material"
+                                    value="{{ $product->material }}">
+                            </div>
+                        </div>
+
 
 
                         <div class="form-group row">

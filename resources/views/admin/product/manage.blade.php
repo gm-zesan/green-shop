@@ -20,6 +20,7 @@
                                     <th>SL NO</th>
                                     <th>Product Name</th>
                                     <th>Code</th>
+                                    <th>Material</th>
                                     <th>Stock Amount</th>
                                     <th>Image</th>
                                     <th>Publication Status</th>
@@ -32,6 +33,7 @@
                                         <td>{{ $loop->iteration }}</td>
                                         <td>{{ $product->name }}</td>
                                         <td>{{ $product->code }}</td>
+                                        <td>{{ $product->material }}</td>
                                         <td>{{ $product->stock_amount }} {{ $product->unit->name }}</td>
                                         <td><img src="{{ asset($product->image) }}" alt="{{ $product->name }}"
                                                 height="50" width="80"></td>

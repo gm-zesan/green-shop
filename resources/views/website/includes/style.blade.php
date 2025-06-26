@@ -16,3 +16,42 @@
 <link rel="stylesheet" href="{{ asset('/website') }}/assets/css/helper.css" />
 <link rel="stylesheet" href="{{ asset('/website') }}/assets/css/main.css" />
 <link rel="stylesheet" href="{{ asset('/website') }}/assets/css/responsive.css" />
+
+<style>
+    .mission-vision .single-box {
+        background: #f5fff5;
+        padding: 30px;
+        border-radius: 10px;
+        box-shadow: 0 8px 24px rgba(0, 128, 0, 0.1);
+    }
+    .mission-vision h2 {
+        color: #000;
+        font-size: 28px;
+        font-weight: 700;
+        margin-bottom: 20px;
+    }
+    .single-feature {
+        background: #e9f5ec;
+        padding: 25px;
+        height: 100%;;
+        border-radius: 10px;
+        text-align: center;
+        transition: 0.3s;
+    }
+    .single-feature h3 {
+        color: #000;
+        margin-bottom: 20px;
+        font-size: 20px;
+        font-weight: 900;
+    }
+    .single-feature i {
+        font-size: 40px;
+        color: #2d6a4f;
+        margin-bottom: 15px;
+    }
+    .single-feature:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 8px 20px rgba(0, 128, 0, 0.1);
+    }
+
+</style>

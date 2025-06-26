@@ -16,6 +16,7 @@ class Product extends Model
         'sub_category_id',
         'unit_id',
         'code',
+        'material',
         'model',
         'stock_amount',
         'regular_price',
@@ -48,14 +49,13 @@ class Product extends Model
         self::$product->sub_category_id = $request->sub_category_id;
         self::$product->unit_id         = $request->unit_id;
         self::$product->code            = $request->code;
+        self::$product->material            = $request->material;
         self::$product->model           = $request->model;
         self::$product->stock_amount    = $request->stock_amount;
         self::$product->regular_price   = $request->regular_price;
         self::$product->selling_price   = $request->selling_price;
         self::$product->short_description = $request->short_description;
         self::$product->long_description = $request->long_description;
-        self::$product->islamic_reference = $request->islamic_reference;
-        self::$product->scientific_reference = $request->scientific_reference;
         self::$product->discount        = $request->discount;
         self::$product->image           = self::getImageUrl($request);
         self::$product->status          = $request->status;
@@ -81,14 +81,13 @@ class Product extends Model
         self::$product->sub_category_id = $request->sub_category_id;
         self::$product->unit_id         = $request->unit_id;
         self::$product->code            = $request->code;
+        self::$product->material        = $request->material;
         self::$product->model           = $request->model;
         self::$product->stock_amount    = $request->stock_amount;
         self::$product->regular_price   = $request->regular_price;
         self::$product->selling_price   = $request->selling_price;
         self::$product->short_description = $request->short_description;
         self::$product->long_description = $request->long_description;
-        self::$product->islamic_reference = $request->islamic_reference;
-        self::$product->scientific_reference = $request->scientific_reference;
         self::$product->image = self::$imageUrl;
         self::$product->status = $request->status;
         self::$product->save();

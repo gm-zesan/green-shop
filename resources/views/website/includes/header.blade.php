@@ -21,43 +21,31 @@
     <div class="header-middle">
         <div class="container">
             <div class="row align-items-center">
-                <div class="col-lg-5 col-md-3 col-7">
+                <div class="col-lg-2 col-md-3 col-7">
 
                     <a class="navbar-brand" href="{{ route('home') }}">
                         <img src="{{ asset('/website') }}/assets/images/logo/logo.png" alt="Logo">
                     </a>
 
                 </div>
-                {{-- <div class="col-lg-4 col-md-7 d-xs-none">
-                    <div class="main-menu-search">
-                        <div class="navbar-search search-style-5">
-                            <div class="search-select">
-                                <div class="select-position">
-                                    <select id="select1">
-                                        <option selected>All</option>
-                                        <option value="1">option 01</option>
-                                        <option value="2">option 02</option>
-                                        <option value="3">option 03</option>
-                                        <option value="4">option 04</option>
-                                        <option value="5">option 05</option>
-                                    </select>
-                                </div>
-                            </div>
-                            <div class="search-input">
-                                <input type="text" placeholder="Search">
-                            </div>
-                            <div class="search-btn">
-                                <button><i class="lni lni-search-alt"></i></button>
-                            </div>
-                        </div>
-                    </div>
-                </div> --}}
-                <div class="col-lg-7 col-md-9 col-5">
+                <!-- Search Box -->
+                <div class="col-lg-5 col-md-6 col-12 mt-2 mt-lg-0">
+                    <form action="{{ route('search.handle') }}" method="POST" class="d-flex">
+                        @csrf
+                        <input type="text" name="query" class="form-control me-2" placeholder="Search products..." required>
+                        <button class="btn btn-light" type="submit" style="color: #439322; font-weight: bold;">
+                            <i class="lni lni-search"></i>
+                        </button>
+                    </form>
+                </div>
+
+                <!-- Hotline / Cart / Account -->
+                <div class="col-lg-5 col-md-3 col-6">
                     <div class="middle-right-area">
                         <div class="nav-hotline">
                             <i class="lni lni-phone"></i>
                             <h3>Hotline:
-                                <span>(+100) 123 456 7890</span>
+                                <span>+8801921324091</span>
                             </h3>
                         </div>
                         <div class="navbar-cart">
@@ -145,7 +133,7 @@
 
     <div class="container">
         <div class="row align-items-center">
-            <div class="col-lg-9 col-md-6 col-12">
+            <div class="col-12">
                 <div class="nav-inner">
                     <div class="mega-category-menu">
                         <span class="cat-button"><i class="lni lni-menu"></i>All Categories</span>
@@ -208,27 +196,7 @@
 
                 </div>
             </div>
-            <div class="col-lg-3 col-md-6 col-12">
-
-                <div class="nav-social">
-                    {{-- <h5 class="title">Follow Us:</h5> --}}
-                    <ul>
-                        <li>
-                            <a href="javascript:void(0)"><i class="lni lni-facebook-filled"></i></a>
-                        </li>
-                        <li>
-                            <a href="javascript:void(0)"><i class="lni lni-twitter-original"></i></a>
-                        </li>
-                        <li>
-                            <a href="javascript:void(0)"><i class="lni lni-instagram"></i></a>
-                        </li>
-                        <li>
-                            <a href="javascript:void(0)"><i class="lni lni-skype"></i></a>
-                        </li>
-                    </ul>
-                </div>
-
-            </div>
+            
         </div>
     </div>
 

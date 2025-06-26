@@ -2,15 +2,11 @@
     <nav class="navbar top-navbar navbar-expand-md navbar-dark">
         <div class="navbar-header">
             <a class="navbar-brand" href="{{ route('dashboard') }}">
-                <b>
-                    <img src="{{ asset('/admin') }}/assets/images/logo-icon.png" alt="homepage"
-                        class="dark-logo" />
-                    <img src="{{ asset('/admin') }}/assets/images/logo-light-icon.png" alt="homepage" class="light-logo" />
-                </b>
+                
                 <span>
                     <img src="{{ asset('/admin') }}/assets/images/logo-text.png" alt="homepage"
                         class="dark-logo" />
-                    <img src="{{ asset('/admin') }}/assets/images/logo-light-text.png" class="light-logo"
+                    <img src="{{ asset('/admin') }}/assets/images/logo-text.png" class="light-logo"
                         alt="homepage" />
                 </span>
             </a>

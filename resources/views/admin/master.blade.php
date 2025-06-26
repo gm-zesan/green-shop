@@ -18,7 +18,7 @@
     <div class="preloader">
         <div class="loader">
             <div class="loader__figure"></div>
-            <p class="loader__label">As Sunnah</p>
+            <p class="loader__label">Green Shop</p>
         </div>
     </div>
     <div id="main-wrapper">
@@ -56,7 +56,7 @@
 
         <footer class="footer">
             &copy; {{ date('Y - m - d') }} Develop by
-            <a href="https://gm-zesan.netlify.app/">G.M.Zesan</a>
+            <a href="https://gm-zesan.deshicreative.com/">G.M. Zesan</a>
         </footer>
     </div>
 

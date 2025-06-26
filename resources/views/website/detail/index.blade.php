@@ -141,7 +141,7 @@
             </div>
 
 
-            <div class="container eco-section">
+            <!-- <div class="container eco-section">
                 <h2 class="mb-4">Eco Features</h2>
                 <div class="row justify-content-center">
 
@@ -186,6 +186,45 @@
                             <h5>Renewable</h5>
                         </div>
                     </div>
+
+                </div>
+            </div> -->
+
+            <div class="container eco-section">
+                <h2 class="mb-4">Eco Features</h2>
+
+                @if($ecoScore !== null)
+                    <div class="text-center mb-4">
+                        <h4>Eco Score: {{ $ecoScore }} / 6</h4>
+                    </div>
+                @endif
+
+                <div class="row justify-content-center">
+
+                    @php
+                        $features = [
+                            'biodegradable' => 'Biodegradable',
+                            'recyclable' => 'Recyclable',
+                            'low_waste' => 'Low Waste',
+                            'eco_packaging' => 'Eco Packaging',
+                            'low_carbon' => 'Low Carbon',
+                            'renewable' => 'Renewable',
+                        ];
+                    @endphp
+
+                    @foreach ($features as $key => $label)
+                        @php
+                            $enabled = isset($ecoParameters[$key]) && $ecoParameters[$key];
+                            $image = $key . '.png';
+                        @endphp
+
+                        <div class="col-6 col-md-4 col-lg-2">
+                            <div class="eco-icon {{ $enabled ? '' : 'faded' }}">
+                                <img src="{{ asset('website/assets/images/feature/' . $image) }}" alt="{{ $label }}">
+                                <h5>{{ $label }}</h5>
+                            </div>
+                        </div>
+                    @endforeach
 
                 </div>
             </div>

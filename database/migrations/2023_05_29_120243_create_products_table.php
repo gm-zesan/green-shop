@@ -20,6 +20,7 @@ return new class extends Migration
             $table->foreignId('unit_id')->constrained('units');
         
             $table->string('code')->unique();
+            $table->string('material')->nullable();
             $table->string('model')->nullable();
             $table->integer('stock_amount')->default(0);
             $table->integer('regular_price')->default(0);

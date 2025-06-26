@@ -7,6 +7,7 @@ use App\Models\BlogCategory;
 use App\Models\Category;
 use App\Models\Product;
 use Illuminate\Http\Request;
+use Illuminate\Support\Facades\Http;
 
 class MyCommerceController extends Controller
 {
@@ -55,22 +56,63 @@ class MyCommerceController extends Controller
         return view('website.products.index',['products'=>$products]);
     }
 
-    public function detail($id) {
-        $product = Product::find($id);
+    // public function detail($id) {
+    //     $product = Product::find($id);
+    //     $product->hit_count += 1;
+    //     $product->save();
+
+    //     $relatedProducts = Product::where('category_id', $product->category_id)
+    //                        ->where('id', '!=', $id)
+    //                        ->orderBy('id', 'desc')
+    //                        ->limit(4)
+    //                        ->get();
+    
+    //     return view('website.detail.index', [
+    //         'product' => $product,
+    //         'products' => $relatedProducts
+    //     ]);
+    // }
+
+    public function detail($id)
+    {
+        $product = Product::with('category')->findOrFail($id);
         $product->hit_count += 1;
         $product->save();
 
+        try {
+            $response = Http::timeout(10)->post('https://eco-score-api.onrender.com/predict', [
+                'title' => $product->name,
+                'description' => $product->short_description,
+                'material' => $product->material,
+                'category' => $product->category->name,
+            ]);
+
+            $ecoData = $response->json();
+            $ecoParameters = $ecoData['eco_parameters'] ?? [];
+            $ecoScore = $ecoData['eco_score'] ?? null;
+
+        } catch (\Exception $e) {
+            $ecoParameters = [];
+            $ecoScore = null;
+        }
+
         $relatedProducts = Product::where('category_id', $product->category_id)
-                           ->where('id', '!=', $id)
-                           ->orderBy('id', 'desc')
-                           ->limit(4)
-                           ->get();
-    
+                        ->where('id', '!=', $id)
+                        ->orderBy('id', 'desc')
+                        ->limit(4)
+                        ->get();
+
         return view('website.detail.index', [
             'product' => $product,
-            'products' => $relatedProducts
+            'products' => $relatedProducts,
+            'ecoParameters' => $ecoParameters,
+            'ecoScore' => $ecoScore,
         ]);
     }
+
+
+
+
 
     public function contact(){
         return view('website.contact.index');

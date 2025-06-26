@@ -13,22 +13,13 @@
                         <div class="col-lg-3 col-md-6 col-12">
                             <div class="single-footer f-contact">
                                 <h3>Get In Touch With Us</h3>
-                                <p class="phone">Phone: +1 (900) 33 169 7720</p>
-                                <ul>
-                                    <li><span>Monday-Friday: </span> 9.00 am - 8.00 pm</li>
-                                    <li><span>Saturday: </span> 10.00 am - 6.00 pm</li>
-                                </ul>
-                                <p class="mail">
-                                    <a href="https://demo.graygrids.com/cdn-cgi/l/email-protection#5b282e2b2b34292f1b2833342b3c29323f2875383436">
-                                        <span
-                                            class="__cf_email__"
-                                            data-cfemail="98ebede8e8f7eaecd8ebf0f7e8ffeaf1fcebb6fbf7f5">[email&#160;protected]</span>
-                                        </a>
-                                </p>
+                                <p class="phone">Phone: +8801921324091</p>
+                                <p class="address">Address: House # 42, Road # 10, Nikunja 2, Dhaka-1229, Bangladesh</p>
+                                <p class="email">Email: <a href="mailto:gmzesan7767@gmail.com">gmzesan7767@gmail.com</a></p>
                             </div>
                         </div>
                         
-                        <div class="col-lg-3 col-md-6 col-12">
+                        <div class="col-lg-2 col-md-6 col-12">
 
                             <div class="single-footer f-link">
                                 <h3>Pages</h3>
@@ -55,10 +46,10 @@
 
                         </div>
 
-                        <div class="col-lg-3 col-md-6 col-12">
+                        <div class="col-lg-4 col-md-6 col-12">
                             <div class="single-footer f-link">
                                 <h3>Our Categories</h3>
-                                <ul>
+                                <ul style="column-count: 2;">
                                     @foreach ($categories as $category)
                                         <li>
                                             <a href="{{ route('product-category', ['id' => $category->id]) }}">
@@ -82,7 +73,7 @@
                     <div class="row align-items-center">
                         <div class="col-md-6 col-12">
                             <div class="copyright">
-                                <p>Copyright &copy; 2024. Developed by<a href="https://gm-zesan.netlify.app/" rel="nofollow" target="_blank">G.M. Zesan</a></p>
+                                <p>Copyright &copy; {{ date('Y - m - d') }} Developed by<a href="https://gm-zesan.deshicreative.com/">G.M. Zesan</a></p>
                             </div>
                         </div>
                         <div class="col-md-6 col-12">

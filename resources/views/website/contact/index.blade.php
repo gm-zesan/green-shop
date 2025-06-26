@@ -30,35 +30,39 @@
                             <div class="single-info-head">
 
                                 <div class="single-info">
-                                    <i class="lni lni-map"></i>
-                                    <h3>Address</h3>
+                                    <div class="d-flex align-items-center">
+                                        <i class="lni lni-map"></i>
+                                        <h3 class="ms-3">Address</h3>
+                                    </div>
                                     <ul>
-                                        <li>44 Shirley Ave. West Chicago,<br> IL 60185, USA.</li>
+                                        <li>House #42, Road #10, Nikunja 2, Dhaka, Bangladesh</li>
                                     </ul>
                                 </div>
 
 
                                 <div class="single-info">
-                                    <i class="lni lni-phone"></i>
-                                    <h3>Call us on</h3>
+                                    <div class="d-flex align-items-center">
+                                        <i class="lni lni-phone"></i>
+                                        <h3 class="ms-3">Call on</h3>
+                                    </div>
                                     <ul>
-                                        <li><a href="tel:+18005554400">+1 800 555 44 00 (Toll free)</a></li>
-                                        <li><a href="tel:+321556667890">+321 55 666 7890</a></li>
+                                        <li><a href="tel:+8801921324091">+8801921324091</a></li>
+                                        <li><a href="tel:+8801921324092">+8801921324092</a></li>
                                     </ul>
                                 </div>
 
 
                                 <div class="single-info">
-                                    <i class="lni lni-envelope"></i>
-                                    <h3>Mail at</h3>
+                                    <div class="d-flex align-items-center">
+                                        <i class="lni lni-envelope"></i>
+                                        <h3 class="ms-3">Mail at</h3>
+                                    </div>
+                                    
                                     <ul>
-                                        <li><a
-                                                href="#"><span
-                                                    class="__cf_email__">[email&#160;protected]</span></a>
-                                        </li>
-                                        <li><a
-                                                href="#"><span
-                                                    class="__cf_email__">[email&#160;protected]</span></a>
+                                        <li>
+                                            <a href="mailto:gmzesan7767@gmail.com">
+                                                gmzesan7767@gmail.com
+                                            </a>
                                         </li>
                                     </ul>
                                 </div>

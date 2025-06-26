@@ -87,6 +87,16 @@
                             </div>
                         </div>
 
+                        <div class="form-group row">
+                            <label for="" class="col-sm-3 control-label">Product Material <span class="text-danger">
+                                    *</span>
+                            </label>
+                            <div class="col-sm-9">
+                                <input type="text" class="form-control" id="" name="material"
+                                    placeholder="Product Material">
+                            </div>
+                        </div>
+
 
 
                         <div class="form-group row">

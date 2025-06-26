@@ -6,14 +6,33 @@
 - Node.js
 - MySQL or any supported database
 
+
+
+## Live Website Demo Link
+
+- 🌐 URL: https://green-shop.deshicreative.com/
+
+
+---
+
+
+## 🔐 Admin Panel Access (Demo)
+
+- 🌐 URL: https://green-shop.deshicreative.com/login
+- 📧 Email: gmzesan7767@gmail.com
+- 🔑 Password: 12345678aA
+
+
+
+
 ## Installation
 
 Follow these steps to get the project running on your local machine:
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/gm-zesan/As-Sunnah-Products.git
-cd As-Sunnah-Products
+git clone https://github.com/gm-zesan/green-shop.git
+cd green-shop
 ```
 
 ### 2. Install Dependencies
@@ -28,9 +47,9 @@ cp .env.example .env
 ```
 ### 4. Open .env and update the following values
 ```bash
-APP_NAME=As-Sunnah-Products
+APP_NAME=Green_Shop
 DB_CONNECTION=mysql
-DB_DATABASE=as_sunnah
+DB_DATABASE=green_shop
 ```
 ### 5. Generate Application Key
 ```bash

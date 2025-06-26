@@ -55,8 +55,8 @@ class ProductController extends Controller
 
 
     public function delete($id){
-        Product::deletedProduct($id);
         OtherImage::deletedOtherImage($id);
+        Product::deletedProduct($id);
         return redirect('/product/manage')->with('message','Product delete successfully');
     }
 
